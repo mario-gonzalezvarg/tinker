@@ -1,0 +1,32 @@
+# Build output folders
+Debug/
+Release/
+build/
+**/Debug/
+**/Release/
+
+# Compiled artifacts
+*.o
+*.a
+*.d
+*.elf
+*.bin
+*.hex
+*.map
+*.lst
+*.list
+*.srec
+*.out
+*.su
+*.gcno
+*.gcda
+*.gch
+
+# Editor/OS junk
+*~
+*.swp
+.DS_Store
+Thumbs.db
+
+# Eclipse workspace (should not be in a project repo, but ignore just in case)
+.metadata/
